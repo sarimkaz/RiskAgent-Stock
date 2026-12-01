@@ -14,6 +14,17 @@ Every step leaves a time-stamped message in an auditable log.
 > [Limitations](#10-limitations-read-this-before-you-quote-the-numbers).
 
 ---
+<img width="1600" height="786" alt="image" src="https://github.com/user-attachments/assets/0a27a035-5459-49e9-b3a9-27997f35bf83" />
+<img width="1600" height="784" alt="image" src="https://github.com/user-attachments/assets/98bc3328-59d9-479c-98fc-9ef470c759e0" />
+<img width="1600" height="784" alt="image" src="https://github.com/user-attachments/assets/9e5d207e-cb53-447a-9be8-cfe08e8acc99" />
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/2610a4d7-3781-4fc8-8224-0d008c1e102e" />
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/f2b15195-881f-46e1-ae75-99bff108282c" />
+<img width="1600" height="789" alt="image" src="https://github.com/user-attachments/assets/6b12fb57-a2c1-4e19-bf05-9b45f77da8b2" />
+<img width="1600" height="792" alt="image" src="https://github.com/user-attachments/assets/d6fefef8-98d2-4960-b282-389cabc1a96d" />
+<img width="1600" height="787" alt="image" src="https://github.com/user-attachments/assets/302f90f7-784e-4446-8028-e3a342ca5519" />
+<img width="1133" height="908" alt="image" src="https://github.com/user-attachments/assets/7ec9d584-de3c-435f-b1a0-372837b9933d" />
+
+---
 
 ## Table of contents
 
