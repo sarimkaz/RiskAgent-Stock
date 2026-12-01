@@ -520,9 +520,8 @@ riskagent-stock/
 **Stack:** Python · TensorFlow/Keras (LSTM auto-encoder, Bi-GRU) · scikit-learn (fallback backend, metrics) ·
 NumPy · pandas · Matplotlib · Plotly · Streamlit · joblib (optional `yfinance`, `Pillow`).
 
-**License:** add a `LICENSE` file (MIT is a common choice for student projects).
 
-**Author:** *Your Name* — [LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/)
+**Author:** SARIM KAZMI
 Final-year engineering mini-project. Feedback and issues welcome.
 
 > *Disclaimer: for educational and research purposes only. Not investment advice and not a production surveillance system.*
