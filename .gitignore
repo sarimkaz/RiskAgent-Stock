@@ -1,29 +1,45 @@
 
-# Virtual environments
+# =====================================
+# ENVIRONMENTS / CACHES
+# =====================================
 venv/
 .venv/
 env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+__MACOSX/
+.DS_Store
 
-# Environment variables / secrets
+# =====================================
+# ENVIRONMENT VARIABLES / SECRETS
+# =====================================
 .env
 .env.*
 !.env.example
 
-# Python cache
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.ipynb_checkpoints/
-
-# OS / editor files
-.DS_Store
-__MACOSX/
+# =====================================
+# EDITORS / IDEs
+# =====================================
 .vscode/
 .idea/
 
-# Generated model files
+# =====================================
+# LARGE OR MACHINE-SPECIFIC ARTEFACTS
+# Regenerate using project scripts
+# =====================================
+outputs/_blackboard.pkl
+outputs/models/
 *.keras
 *.h5
 
-# Large generated cache
-outputs/_blackboard.pkl
+# =====================================
+# KEEP THESE IN THE REPOSITORY
+# =====================================
+# Figures and diagrams
+# Saved CSV / JSON / LOG results
+# Demo cache
+# Reports and documentation
+# Project configuration files
