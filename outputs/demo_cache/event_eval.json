@@ -1,0 +1,99 @@
+{
+  "original_test_split": {
+    "n": 364,
+    "accuracy": 0.9532967032967034,
+    "macro_f1": 0.9531457765778815
+  },
+  "v2_fresh_draw": {
+    "n": 420,
+    "accuracy": 0.9952380952380953,
+    "macro_f1": 0.9952571192411391
+  },
+  "held_out_paraphrases": {
+    "n": 56,
+    "accuracy": 0.7678571428571429,
+    "macro_f1": 0.7694039154123188
+  },
+  "backend": "tensorflow",
+  "n_train": 4396,
+  "held_out_errors": [
+    {
+      "text": "SBI to publish results of postal ballot on friday",
+      "label": "ROUTINE",
+      "pred": "EARNINGS_BEAT",
+      "conf": 0.9900000095367432
+    },
+    {
+      "text": "Maruti Suzuki files disclosure on change in registered office",
+      "label": "ROUTINE",
+      "pred": "REGULATORY",
+      "conf": 0.9559999704360962
+    },
+    {
+      "text": "TCS quarterly numbers underwhelm, margins contract",
+      "label": "EARNINGS_MISS",
+      "pred": "EARNINGS_BEAT",
+      "conf": 1.0
+    },
+    {
+      "text": "Reliance profit slumps as refining margins weaken",
+      "label": "EARNINGS_MISS",
+      "pred": "EARNINGS_BEAT",
+      "conf": 0.9710000157356262
+    },
+    {
+      "text": "HDFC Bank and a smaller lender agree to combine operations",
+      "label": "MNA",
+      "pred": "MGMT_EXIT",
+      "conf": 0.550000011920929
+    },
+    {
+      "text": "Infosys acquires european consulting firm for 500 million dollars",
+      "label": "MNA",
+      "pred": "ROUTINE",
+      "conf": 0.7590000033378601
+    },
+    {
+      "text": "HDFC Bank's managing director to leave post ahead of schedule",
+      "label": "MGMT_EXIT",
+      "pred": "MNA",
+      "conf": 0.9819999933242798
+    },
+    {
+      "text": "SEBI orders probe into trading in shares of Reliance ahead of announcement",
+      "label": "REGULATORY",
+      "pred": "ROUTINE",
+      "conf": 0.5770000219345093
+    },
+    {
+      "text": "Central bank puts business restrictions on Kotak Bank's digital channels",
+      "label": "REGULATORY",
+      "pred": "EARNINGS_BEAT",
+      "conf": 0.9419999718666077
+    },
+    {
+      "text": "Stock exchange asks TCS to explain sharp jump in share price",
+      "label": "REGULATORY",
+      "pred": "EARNINGS_BEAT",
+      "conf": 0.8980000019073486
+    },
+    {
+      "text": "Auditors raise red flags over doubtful related party loans at the company",
+      "label": "FRAUD_PROBE",
+      "pred": "REGULATORY",
+      "conf": 0.9190000295639038
+    },
+    {
+      "text": "Police book promoters of NBFC for cheating depositors",
+      "label": "FRAUD_PROBE",
+      "pred": "MNA",
+      "conf": 0.5329999923706055
+    },
+    {
+      "text": "Company's books under scanner as auditors find fake invoices",
+      "label": "FRAUD_PROBE",
+      "pred": "ROUTINE",
+      "conf": 0.6669999957084656
+    }
+  ]
+}

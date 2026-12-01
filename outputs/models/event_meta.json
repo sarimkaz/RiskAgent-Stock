@@ -1,0 +1,1 @@
+{"backend": "tensorflow", "labels": ["ROUTINE", "EARNINGS_BEAT", "EARNINGS_MISS", "MNA", "MGMT_EXIT", "REGULATORY", "FRAUD_PROBE"]}

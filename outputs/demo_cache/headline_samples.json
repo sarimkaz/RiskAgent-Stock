@@ -1,0 +1,178 @@
+{
+  "SEBI imposes penalty on HDFC Bank": {
+    "label": "REGULATORY",
+    "risk": 0.8,
+    "confidence": 0.9996247291564941,
+    "top3": [
+      [
+        "REGULATORY",
+        0.9996247291564941
+      ],
+      [
+        "FRAUD_PROBE",
+        0.0003732949262484908
+      ],
+      [
+        "ROUTINE",
+        1.9210856407880783e-06
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 6,
+    "reliable": true
+  },
+  "Infosys CEO resigns": {
+    "label": "MGMT_EXIT",
+    "risk": 0.7,
+    "confidence": 0.9563027024269104,
+    "top3": [
+      [
+        "MGMT_EXIT",
+        0.9563027024269104
+      ],
+      [
+        "EARNINGS_MISS",
+        0.03716060891747475
+      ],
+      [
+        "FRAUD_PROBE",
+        0.00579129857942462
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 3,
+    "reliable": true
+  },
+  "TCS Q2 profit rises 12% beating estimates": {
+    "label": "EARNINGS_BEAT",
+    "risk": 0.2,
+    "confidence": 0.9999903440475464,
+    "top3": [
+      [
+        "EARNINGS_BEAT",
+        0.9999903440475464
+      ],
+      [
+        "MNA",
+        9.577871423971374e-06
+      ],
+      [
+        "ROUTINE",
+        8.641415405463704e-08
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 6,
+    "reliable": true
+  },
+  "HDFC Bank shares tumble after weak quarterly results": {
+    "label": "EARNINGS_MISS",
+    "risk": 0.55,
+    "confidence": 0.999935507774353,
+    "top3": [
+      [
+        "EARNINGS_MISS",
+        0.999935507774353
+      ],
+      [
+        "FRAUD_PROBE",
+        5.073596184956841e-05
+      ],
+      [
+        "MGMT_EXIT",
+        1.3475150808517355e-05
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 8,
+    "reliable": true
+  },
+  "RBI fines ICICI Bank for KYC violations": {
+    "label": "REGULATORY",
+    "risk": 0.8,
+    "confidence": 0.9988468885421753,
+    "top3": [
+      [
+        "REGULATORY",
+        0.9988468885421753
+      ],
+      [
+        "FRAUD_PROBE",
+        0.0011322583304718137
+      ],
+      [
+        "ROUTINE",
+        2.0656410924857482e-05
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 7,
+    "reliable": true
+  },
+  "Reliance to buy stake in retail startup": {
+    "label": "MNA",
+    "risk": 0.6,
+    "confidence": 0.9996198415756226,
+    "top3": [
+      [
+        "MNA",
+        0.9996198415756226
+      ],
+      [
+        "EARNINGS_BEAT",
+        0.00037922387127764523
+      ],
+      [
+        "MGMT_EXIT",
+        8.266748636742705e-07
+      ]
+    ],
+    "oov_frac": 0.14285714285714285,
+    "n_tokens": 7,
+    "reliable": true
+  },
+  "Forensic audit uncovers suspicious transactions at the lender": {
+    "label": "FRAUD_PROBE",
+    "risk": 0.95,
+    "confidence": 0.9997357726097107,
+    "top3": [
+      [
+        "FRAUD_PROBE",
+        0.9997357726097107
+      ],
+      [
+        "REGULATORY",
+        0.0002027069713221863
+      ],
+      [
+        "EARNINGS_MISS",
+        5.870006498298608e-05
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 8,
+    "reliable": true
+  },
+  "Wipro announces date of annual general meeting": {
+    "label": "ROUTINE",
+    "risk": 0.05,
+    "confidence": 0.9974583983421326,
+    "top3": [
+      [
+        "ROUTINE",
+        0.9974583983421326
+      ],
+      [
+        "EARNINGS_BEAT",
+        0.002353760413825512
+      ],
+      [
+        "MNA",
+        0.00018583615019451827
+      ]
+    ],
+    "oov_frac": 0.0,
+    "n_tokens": 7,
+    "reliable": true
+  }
+}

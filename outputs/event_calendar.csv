@@ -1,0 +1,14 @@
+symbol,day,headline,event_type,event_risk,confidence
+RELIANCE,13,the group clarifies on possible transaction talks,MNA,0.6,0.7494714260101318
+RELIANCE,15,the nbfc reports strong 1q earnings surprise on higher volumes as the intimation,EARNINGS_BEAT,0.2,0.9829503297805786
+TCS,3,hdfc bank posts better than expected quarterly revenue growth according to sources,EARNINGS_BEAT,0.2,0.9744510054588318
+TCS,4,infosys margins margins expand as infosys tops analyst forecasts amid heavy volumes,EARNINGS_BEAT,0.2,0.9785063862800598
+TCS,10,the conglomerate clarifies report on possible transaction talks,MNA,0.6,0.7992776036262512
+HDFCBANK,0,infosys in talks to buy majority stake in fintech venture in an exchange filing,MNA,0.6,0.9984537363052368
+HDFCBANK,10,the nbfc intimates exchange of analyst call schedule according to sources,ROUTINE,0.05,0.9793866276741028
+INFY,7,exchange seeks clarification from hdfc bank on price movement,REGULATORY,0.8,0.9966129660606384
+INFY,8,the conglomerate reports strong 1q earnings surprise on higher volumes,EARNINGS_BEAT,0.2,0.9848942160606384
+INFY,12,the bank board board approves acquisition of digital lending startup according to sources,MNA,0.6,0.9995050430297852
+ICICIBANK,0,the issuer q2 profit jumps 3 percent beating street estimates amid heavy volumes,EARNINGS_BEAT,0.2,0.9852954149246216
+ICICIBANK,3,tcs reports strong 4q earnings surprise on higher volumes,EARNINGS_BEAT,0.2,0.9848189353942871
+ICICIBANK,5,icici bank posts better than expected quarterly quarterly revenue growth according to sources,EARNINGS_BEAT,0.2,0.9772176146507263

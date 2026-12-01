@@ -1,0 +1,13 @@
+               precision    recall  f1-score   support
+
+      ROUTINE       0.98      0.94      0.96        49
+EARNINGS_BEAT       1.00      0.92      0.96        50
+EARNINGS_MISS       0.98      1.00      0.99        49
+          MNA       0.91      0.94      0.93        53
+    MGMT_EXIT       1.00      0.90      0.95        51
+   REGULATORY       0.89      0.95      0.92        57
+  FRAUD_PROBE       0.83      0.89      0.86        55
+
+     accuracy                           0.93       364
+    macro avg       0.94      0.93      0.94       364
+ weighted avg       0.94      0.93      0.93       364

@@ -1,0 +1,9 @@
+[22:59:27] DataIngestionAgent INFO   | ingested 150,000 ticks / 5 symbols and 1,820 headlines (crossed-quote errors: 0)
+[22:59:27] FeatureAgent       INFO   | engineered 5 features (log_ret, rvol, vol_z, spread_bps, ofi) for 5 symbols
+[22:59:27] LiquidityAgent     SIGNAL | computed spread/Amihud/depth; 6,019 ticks in high-liquidity-stress regime (>0.75)
+[22:59:27] AnomalyAgent       INFO   | built 49,950 look-back windows (seq_len=30, feat=5)
+[22:59:28] AnomalyAgent       INFO   | training LSTM auto-encoder on backend='tensorflow'
+[23:05:31] AnomalyAgent       SIGNAL | AUC=0.836  P=0.417  R=0.382  F1=0.399  flagged=1,749
+[23:05:31] EventAgent         INFO   | training micro language model on backend='tensorflow' (1,456 train / 364 test headlines)
+[23:06:05] EventAgent         SIGNAL | accuracy=0.934  macro-F1=0.937
+[23:06:06] RiskOrchestrator   ALERT  | fused 4 signal streams; raised 1,007 composite risk alerts

@@ -1,0 +1,29 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# Generated model files
+*.keras
+*.h5
+
+# Large generated cache
+outputs/_blackboard.pkl

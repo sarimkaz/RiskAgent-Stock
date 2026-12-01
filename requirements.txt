@@ -1,0 +1,20 @@
+# ---- RiskAgent-Stock requirements ----
+# Primary deep-learning framework (the project's headline requirement).
+tensorflow>=2.12        # on Apple Silicon use: tensorflow-macos + tensorflow-metal
+
+# Scientific stack (also powers the portable fallback backend).
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Optional: pull real NSE daily prices instead of the synthetic feed.
+yfinance
+
+# Optional: Pillow is only needed if you rebuild the report images.
+pillow
+
+# ---- live dashboard / demo ----
+streamlit>=1.37        # st.fragment(run_every=...) is used for the streaming replay
+plotly
+joblib

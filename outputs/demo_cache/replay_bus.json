@@ -1,0 +1,188 @@
+[
+ {
+  "tick": 0,
+  "sender": "DataIngestionAgent",
+  "kind": "INFO",
+  "text": "stream open: HDFCBANK session 3, 1500 ticks, primed with 100 prior ticks"
+ },
+ {
+  "tick": 0,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 0: liquidity stress 0.78 > 0.75"
+ },
+ {
+  "tick": 6,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 6: liquidity stress 0.76 > 0.75"
+ },
+ {
+  "tick": 12,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 12: liquidity stress 0.76 > 0.75"
+ },
+ {
+  "tick": 186,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 186: reconstruction anomaly score 0.934"
+ },
+ {
+  "tick": 500,
+  "sender": "DataIngestionAgent",
+  "kind": "INFO",
+  "text": "SHOCK INJECTED @tick 500: Spread blow-out (250 bps for 12 ticks)"
+ },
+ {
+  "tick": 500,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 500: reconstruction anomaly score 0.999"
+ },
+ {
+  "tick": 512,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 512: reconstruction anomaly score 0.994"
+ },
+ {
+  "tick": 543,
+  "sender": "RiskOrchestrator",
+  "kind": "INFO",
+  "text": "no alert within 42 ticks of 'spread_blowout' (composite peaked 0.558 < threshold 0.6); lower the threshold to see it fire"
+ },
+ {
+  "tick": 800,
+  "sender": "DataIngestionAgent",
+  "kind": "INFO",
+  "text": "SHOCK INJECTED @tick 800: Flash crash (-4% over ~20 ticks, volume x6, wide spreads)"
+ },
+ {
+  "tick": 802,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 802: reconstruction anomaly score 0.997"
+ },
+ {
+  "tick": 803,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 803: composite 0.612 > 0.6 [anom 1.00 | liq 0.59 | evt 0.05 | vol 0.99]"
+ },
+ {
+  "tick": 803,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "DETECTED 'flash_crash' 3 ticks (45s market time) after injection"
+ },
+ {
+  "tick": 810,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 810: reconstruction anomaly score 0.918"
+ },
+ {
+  "tick": 810,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 810: composite 0.615 > 0.6 [anom 0.92 | liq 0.72 | evt 0.05 | vol 0.99]"
+ },
+ {
+  "tick": 811,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 811: liquidity stress 0.76 > 0.75"
+ },
+ {
+  "tick": 992,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 992: reconstruction anomaly score 0.957"
+ },
+ {
+  "tick": 1088,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 1088: reconstruction anomaly score 0.945"
+ },
+ {
+  "tick": 1100,
+  "sender": "EventAgent",
+  "kind": "SIGNAL",
+  "text": "headline classified REGULATORY conf=100% -> event_risk=0.80"
+ },
+ {
+  "tick": 1131,
+  "sender": "RiskOrchestrator",
+  "kind": "INFO",
+  "text": "no alert within 30 ticks of 'headline' (composite peaked 0.552 < threshold 0.6); lower the threshold to see it fire"
+ },
+ {
+  "tick": 1292,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 1292: composite 0.633 > 0.6 [anom 0.67 | liq 0.36 | evt 0.80 | vol 0.67]"
+ },
+ {
+  "tick": 1297,
+  "sender": "AnomalyAgent",
+  "kind": "SIGNAL",
+  "text": "tick 1297: reconstruction anomaly score 0.915"
+ },
+ {
+  "tick": 1332,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 1332: composite 0.605 > 0.6 [anom 0.66 | liq 0.37 | evt 0.80 | vol 0.44]"
+ },
+ {
+  "tick": 1375,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 1375: composite 0.606 > 0.6 [anom 0.54 | liq 0.51 | evt 0.80 | vol 0.50]"
+ },
+ {
+  "tick": 1391,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 1391: composite 0.600 > 0.6 [anom 0.47 | liq 0.56 | evt 0.80 | vol 0.53]"
+ },
+ {
+  "tick": 1405,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 1405: composite 0.614 > 0.6 [anom 0.51 | liq 0.58 | evt 0.80 | vol 0.51]"
+ },
+ {
+  "tick": 1413,
+  "sender": "RiskOrchestrator",
+  "kind": "ALERT",
+  "text": "tick 1413: composite 0.609 > 0.6 [anom 0.49 | liq 0.59 | evt 0.80 | vol 0.50]"
+ },
+ {
+  "tick": 1467,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 1467: liquidity stress 0.75 > 0.75"
+ },
+ {
+  "tick": 1471,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 1471: liquidity stress 0.75 > 0.75"
+ },
+ {
+  "tick": 1482,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 1482: liquidity stress 0.75 > 0.75"
+ },
+ {
+  "tick": 1493,
+  "sender": "LiquidityAgent",
+  "kind": "SIGNAL",
+  "text": "tick 1493: liquidity stress 0.76 > 0.75"
+ }
+]

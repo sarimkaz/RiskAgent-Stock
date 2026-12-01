@@ -1,0 +1,6 @@
+{
+  "per_tick_ms_p50": 106.50754999369383,
+  "per_tick_ms_p95": 139.17552498169243,
+  "bulk_ticks_per_sec": 215.52841108778168,
+  "note": "causal engine incl. LSTM auto-encoder inference; excludes training. Market tick interval is 15 s per symbol."
+}
